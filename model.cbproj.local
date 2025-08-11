@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>1899.12.30 00:00:00.000.503,U:\PRJ\STT\SoftDisplay\v5\serial.cpp=</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.262,=U:\PRJ\STT\SoftDisplay\v5\serial.cpp</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.843,U:\PRJ\STT\VOZNICA_RG\PUI\Model\Unit1.h=U:\PRJ\STT\VOZNICA_RG\PUI\Model\PP.h</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.583,=U:\PRJ\STT\VOZNICA_RG\PUI\Model\Unit1.cpp</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.587,U:\PRJ\STT\VOZNICA_RG\PUI\Model\Unit1.h=U:\PRJ\STT\VOZNICA_RG\PUI\Model\Ctrl.h</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.090,U:\PRJ\STT\VOZNICA_RG\PUI\Model\Ctrl.cpp=U:\PRJ\STT\VOZNICA_RG\PUI\Model\PC.cpp</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.601,=C:\Users\User\Documents\RAD Studio\Projects\Project2.res</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.483,C:\Users\User\Documents\RAD Studio\Projects\Project2.cbproj=U:\PRJ\STT\VOZNICA_RG\PUI\Model\model.cbproj</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.343,C:\Users\User\Documents\RAD Studio\Projects\Unit1.cpp=U:\PRJ\STT\VOZNICA_RG\PUI\Model\MForm.cpp</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.620,=C:\Users\User\Documents\RAD Studio\Projects\Unit1.cpp</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.253,=U:\PRJ\STT\VOZNICA_RG\PUI\Model\serial.cpp</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.090,U:\PRJ\STT\VOZNICA_RG\PUI\Model\Ctrl.h=U:\PRJ\STT\VOZNICA_RG\PUI\Model\PC.h</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.343,C:\Users\User\Documents\RAD Studio\Projects\Unit1.h=U:\PRJ\STT\VOZNICA_RG\PUI\Model\MForm.h</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.325,U:\PRJ\STT\VOZNICA_RG\PUI\Model\NRL.h=U:\PRJ\STT\VOZNICA_RG\PUI\Model\Unit1.h</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.343,C:\Users\User\Documents\RAD Studio\Projects\Unit1.dfm=U:\PRJ\STT\VOZNICA_RG\PUI\Model\MForm.dfm</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.113,=U:\PRJ\STT\VOZNICA_RG\PUI\Model\Unit1.cpp</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.771,=U:\PRJ\STT\VOZNICA_RG\PUI\Model\Unit1.cpp</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.843,U:\PRJ\STT\VOZNICA_RG\PUI\Model\Unit1.cpp=U:\PRJ\STT\VOZNICA_RG\PUI\Model\PP.cpp</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.325,U:\PRJ\STT\VOZNICA_RG\PUI\Model\NRL.cpp=U:\PRJ\STT\VOZNICA_RG\PUI\Model\Unit1.cpp</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.587,U:\PRJ\STT\VOZNICA_RG\PUI\Model\Unit1.cpp=U:\PRJ\STT\VOZNICA_RG\PUI\Model\Ctrl.cpp</Transaction>
+  </Transactions>
+	<ProjectSortOrder AutoSort="0" SortType="0">
+    <File Path="MForm.cpp"/>
+    <File Path="MForm.cpp"/>
+    <File Path="MForm.dfm"/>
+    <File Path="MForm.h"/>
+    <File Path="model.cpp"/>
+    <File Path="model.res"/>
+    <File Path="NRL.cpp"/>
+    <File Path="NRL.cpp"/>
+    <File Path="NRL.h"/>
+    <File Path="PC.cpp"/>
+    <File Path="PC.cpp"/>
+    <File Path="PC.h"/>
+    <File Path="PP.cpp"/>
+    <File Path="PP.cpp"/>
+    <File Path="PP.h"/>
+    <File Path="serial.cpp"/>
+    <File Path="serial.cpp"/>
+    <File Path="serial.h"/>
+  </ProjectSortOrder>
+</BorlandProject>
